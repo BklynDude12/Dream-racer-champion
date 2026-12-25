@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dream Racer Champion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="countdown" class="countdown hidden">3</div>
+
+  <header class="hud">
+    <section class="hud-box position"><strong id="position">1</strong><span>/ 6</span><small>POSITION</small></section>
+    <section class="hud-box lap">LAP <strong id="lap">1</strong><span>/ 3</span></section>
+    <section class="hud-box speed"><strong id="speed">0</strong><small>KM/H</small></section>
+  </header>
+
+  <div class="controls-hint">
+    <span>W / ↑ Accelerate</span>
+    <span>S / ↓ Brake</span>
+    <span>A D / ← → Steer</span>
+  </div>
+
+  <div id="startScreen" class="panel">
+    <div class="eyebrow">DREAM RACER</div>
+    <h1>CHAMPIONSHIP</h1>
+    <p>Race 5 AI drivers across the night circuit.</p>
+    <button id="startButton">START RACE</button>
+  </div>
+
+  <div id="finishScreen" class="panel hidden">
+    <div class="eyebrow">RACE COMPLETE</div>
+    <h1 id="finishTitle">VICTORY</h1>
+    <p id="finishStats"></p>
+    <button id="restartButton">RACE AGAIN</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
